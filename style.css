@@ -181,7 +181,6 @@ body {
     cursor: pointer;
     border: 2px solid #bed62f;
     width: fit-content;
-    margin-top: 10px;
 }
 
 .cta-button:hover {
